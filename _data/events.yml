@@ -1,4 +1,4 @@
-last_updated: '2026-11-01'
+last_updated: '2026-12-02'
 congresses:
 - id: bachelier
   name: Bachelier Finance Society World Congress
@@ -16,8 +16,7 @@ congresses:
     abstract_deadline: ''
     registration_deadline: ''
     edition_website: https://www.bacheliercongress.com/
-    notes: 14th BFS World Congress. Call for proposals for the 2030 congress open
-      until 31 December 2027.
+    notes: 14th BFS World Congress; held biennially.
 - id: seio
   name: Congreso de la Sociedad Española de Estadística e Investigación Operativa
   short_name: SEIO
@@ -34,9 +33,9 @@ congresses:
     abstract_deadline: ''
     registration_deadline: ''
     edition_website: https://seio2026.com
-    notes: XLII Congreso Nacional SEIO 2026 was held in Santiago de Compostela on
-      2-5 September 2026 (already passed). Next edition (XLIII, expected around early
-      2028 given the 18-month cycle) has not yet been announced on seio.es.
+    notes: XLII Congress (Santiago de Compostela, 2-5 Sept 2026) has passed. XLIII
+      Congress is planned for spring 2028; call for host proposals closed 3 July 2026
+      but host and dates not yet publicly announced.
 - id: iwspa
   name: International Workshop on Statistical Process Analysis
   short_name: IWSPA
@@ -53,10 +52,8 @@ congresses:
     abstract_deadline: ''
     registration_deadline: ''
     edition_website: https://sites.google.com/view/iwspa2026/home
-    notes: The 5th IWSPA (International Workshop on Stochastic Processes and Their
-      Applications) was held June 30-July 2, 2026 at the University of Extremadura,
-      Badajoz, Spain (already passed). No next edition has been announced yet on the
-      SEIO working group page or seio.es.
+    notes: 5th edition (IWSPA 2026) took place 30 June – 2 July 2026 in Badajoz, Spain.
+      No 6th edition has been publicly announced yet.
 - id: clapem
   name: Latin American Congress of Probability and Mathematical Statistics
   short_name: CLAPEM
@@ -73,6 +70,6 @@ congresses:
     abstract_deadline: ''
     registration_deadline: ''
     edition_website: ''
-    notes: The XVII CLAPEM was held March 2-6, 2026 in Montevideo, Uruguay (already
-      passed). The XVIII edition (expected around 2028-2029 given the 2-3 year cycle)
-      has not yet been announced on clapem.org or the SLAPEM website.
+    notes: XVII CLAPEM (Montevideo, 2-6 March 2026) has passed. XVIII edition not
+      yet announced; CLAPEM is held every 2-3 years so next edition expected around
+      2028-2029.
